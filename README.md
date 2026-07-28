@@ -1,6 +1,6 @@
 #  👨‍💻 Carlos Takashi
 
-**Desenvolvedor FullStack**
+**Desenvolvedor FullStack • Ciência da Computação**
 
 Me chamo Carlos Takashi, tenho 19 anos e sou estudante de Ciência da Computação. Concluí o Ensino Médio Técnico no Senac, com formação em Internet das Coisas (IoT), onde desenvolvi uma base sólida em programação, lógica e tecnologia.
 

@@ -2,7 +2,11 @@
 
 **Desenvolvedor FullStack**
 
-Me chamo Carlos Takashi, sou um jovem de 19 anos, terminei o ensino medio no Senac, no curso em Internet das Coisas, agora estou cursando Ciência da Computação. Amo programar e tecnologia desde criança.
+Me chamo Carlos Takashi, tenho 19 anos e sou estudante de Ciência da Computação. Concluí o Ensino Médio Técnico no Senac, com formação em Internet das Coisas (IoT), onde desenvolvi uma base sólida em programação, lógica e tecnologia.
+
+Sou apaixonado por tecnologia desde criança e encontrei na programação uma forma de transformar ideias em soluções. Estou sempre buscando aprender novas linguagens, ferramentas e boas práticas de desenvolvimento para evoluir como profissional.
+
+Atualmente, utilizo este GitHub para compartilhar meus projetos, estudos e desafios, demonstrando minha evolução e colocando em prática os conhecimentos adquiridos durante a faculdade e em estudos pessoais.
 
 ---
 
@@ -51,6 +55,14 @@ Me chamo Carlos Takashi, sou um jovem de 19 anos, terminei o ensino medio no Sen
 />
 
 <br/>
+
+---
+🎯 Objetivos
+
+Meu objetivo é conquistar uma oportunidade de estágio ou minha primeira experiência profissional na área de desenvolvimento de software, contribuindo com dedicação, aprendizado contínuo e vontade de crescer.
+
+Seja bem-vindo ao meu perfil! Fique à vontade para explorar meus projetos e acompanhar minha evolução como desenvolvedor.
+
 <br/>
 
 

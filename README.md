@@ -1,4 +1,4 @@
-#  Carlos Takashi
+#  👨‍💻 Carlos Takashi
 
 **Desenvolvedor FullStack**
 
